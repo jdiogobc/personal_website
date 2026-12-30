@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!--
+  Chubby Pirates: privacy policy and players' rules.
+  The game opens this page at /ChubbyPrivacy and /ChubbyPrivacy#rules, and those addresses are inside every build:
+  do not move or rename this folder without leaving a redirect behind.
+  The same text is kept in the game's repository (Docs/Store/PrivacyPolicy.md and PlayerRules.md): change both.
+  The page loads nothing from other websites, on purpose.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chubby Pirates: privacy policy and rules</title>
+  <meta name="description" content="The privacy policy and the players' rules of the game Chubby Pirates.">
+  <link rel="icon" type="image/png" href="/ChubbyPrivacy/icon.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fff8ea;
+      --card: #fffdf7;
+      --ink: #24191b;
+      --soft: #6a5850;
+      --line: #e6d5bb;
+      --link: #b3261c;
+      --sea: #247f85;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1b1315;
+        --card: #24191b;
+        --ink: #fff3db;
+        --soft: #ceb49e;
+        --line: #45343a;
+        --link: #ff8b78;
+        --sea: #1c666b;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      overflow-wrap: break-word;
+    }
+
+    header {
+      background: var(--sea);
+      padding: 2rem 1.25rem 1.75rem;
+      text-align: center;
+    }
+
+    header img { width: min(320px, 72vw); height: auto; }
+
+    nav { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
+
+    nav a {
+      background: #fff3db;
+      border-radius: .6rem;
+      color: #24191b;
+      font-weight: 700;
+      padding: .6rem 1.1rem;
+      text-decoration: none;
+    }
+
+    nav a:hover { background: #ffd05c; }
+
+    main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+
+    article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      padding: clamp(1.25rem, 5vw, 2.75rem);
+      margin-bottom: 1.5rem;
+    }
+
+    h1 { font-size: clamp(1.6rem, 6vw, 2.1rem); line-height: 1.2; margin: 0 0 .5rem; scroll-margin-top: 1rem; }
+
+    h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.25rem 0 .5rem; }
+
+    p, ul, ol { margin: 0 0 1rem; }
+
+    ul, ol { padding-left: 1.35rem; }
+
+    li { margin-bottom: .45rem; }
+
+    a { color: var(--link); }
+
+    a:focus-visible { outline: 3px solid #ffd05c; outline-offset: 2px; }
+
+    .date { color: var(--soft); }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+<header>
+  <img src="/ChubbyPrivacy/logo.png" width="640" height="290" alt="Chubby Pirates">
+  <nav aria-label="On this page">
+    <a href="#privacy">Privacy policy</a>
+    <a href="#rules">The rules on board</a>
+  </nav>
+</header>
+
+<main>
+<article>
+  <h1 id="privacy">Chubby Pirates: privacy policy</h1>
+  <p class="date">Last changed: 30 December 2026</p>
+  <p>Chubby Pirates is made by José Diogo Cunha, Switzerland. Contact: <a href="mailto:contact@diogo-cunha.com">contact@diogo-cunha.com</a></p>
+  <p>There are no accounts and no ads. This is the data the game uses, and who receives it:</p>
+  <ul>
+    <li><strong>Playing online</strong> (Photon, by Exit Games): your IP address, your nickname, a random player number and what you do in the match. Other players see your nickname and how you play. We do not keep it.</li>
+    <li><strong>Looking for updates, and this website</strong> (Netlify): your IP address, in server logs kept for a limited time.</li>
+    <li><strong>Statistics, only if you say yes</strong> (GameAnalytics): when you play, how your matches and the tutorial go, how well the game runs, errors, the version of the game and of your system, your phone's maker and model, your approximate location (from the IP address) and a random number. Kept for up to 12 months.</li>
+    <li><strong>Reporting a player, only when you do it</strong> (Google Forms): the reported name, the reason, the match and both players' random numbers. Kept for as long as we need to deal with it.</li>
+    <li><strong>Purchases</strong> (Google Play or Steam): the store takes the payment, and we do not receive your payment details. The purchase software, by Unity, may send technical data about errors.</li>
+  </ul>
+  <p>Your nickname, settings and progress are saved on your device. If you write to us, we keep your message for as long as we need to deal with it.</p>
+
+  <h2>Why we use it</h2>
+  <p>To give you the game you asked for (playing online, purchases), with your consent (statistics), and for our legitimate interest in a game that works and is fair (updates, player reports): GDPR Art. 6(1)(b), (a) and (f).</p>
+
+  <h2>How it is sent</h2>
+  <p>Signing in, statistics and reports are sent encrypted. The match itself, with your nickname, is not. Some of these companies work outside your country, under safeguards such as the EU's standard contractual clauses.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Statistics:</strong> stop them at any time with PRIVACY in the main menu, then NO, THANKS. To have those already sent deleted, first write down "Your number" shown there and send it to us.</li>
+    <li><strong>Your rights:</strong> you can ask us for access to your data, a copy, correction, deletion or restriction, object to its use, and complain to your data protection authority.</li>
+    <li><strong>Age:</strong> the game is for players of 13 and older. If you are under 16, ask a parent before you say yes to statistics.</li>
+  </ul>
+  <p>We may update this policy. The date above shows the latest change.</p>
+</article>
+
+<article>
+  <h1 id="rules">Chubby Pirates: the rules on board</h1>
+  <p class="date">Last changed: 30 December 2026</p>
+  <p>By playing you accept these rules.</p>
+  <ol>
+    <li>No insulting, hateful, sexual or advertising nicknames, no private details, and no pretending to be somebody else.</li>
+    <li>No cheating, and no ruining matches on purpose.</li>
+    <li>Report players from the scoreboard, or write to <a href="mailto:contact@diogo-cunha.com">contact@diogo-cunha.com</a>.</li>
+    <li>We may hide the names of players who break the rules, or keep them out of online play.</li>
+    <li>The game is provided as it is, without any warranty, as far as the law allows. It may change or end at any time.</li>
+  </ol>
+  <p>You must be 13 or older to play online.</p>
+</article>
+</main>
+</body>
+</html>
